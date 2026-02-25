@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ẩm thực Quảng Trị • Trạm dừng cho xe đường dài</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">QT</div>
+        <div class="brand-text">
+          <strong>Quảng Trị Dừng Chân</strong>
+          <span>Gợi ý ăn uống & nghỉ chân</span>
+        </div>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Tìm quán ăn, nhà nghỉ, tuyến đường..." />
+      </div>
+      <div class="actions">
+        <button type="button">Lưu lộ trình</button>
+        <button type="button" class="primary">Đăng gợi ý</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar left">
+        <section class="card">
+          <h2>Thông tin nhanh</h2>
+          <div class="stat">
+            <strong>+32</strong>
+            <span>điểm dừng uy tín</span>
+          </div>
+          <div class="stat">
+            <strong>Đỗ rộng</strong>
+            <span>ưu tiên xe tải 15-30T</span>
+          </div>
+          <div class="stat">
+            <strong>Giá rõ</strong>
+            <span>liên hệ trực tiếp tại quán</span>
+          </div>
+        </section>
+
+        <section class="card filters" data-filter-wrap>
+          <h2>Bộ lọc nhanh</h2>
+          <p>Chọn loại điểm dừng, ngân sách và ưu tiên.</p>
+
+          <div class="filter-group" data-filter-group="type">
+            <label>Loại điểm dừng</label>
+            <div class="chip-group">
+              <button class="chip active" data-value="all" type="button">Tất cả</button>
+              <button class="chip" data-value="eat" type="button">Nhà ăn / Cafe</button>
+              <button class="chip" data-value="sleep" type="button">Nhà nghỉ / Khách sạn</button>
+            </div>
+          </div>
+
+          <div class="filter-group" data-filter-group="price">
+            <label>Ngân sách</label>
+            <div class="chip-group">
+              <button class="chip active" data-value="all" type="button">Tất cả</button>
+              <button class="chip" data-value="low" type="button">Tiết kiệm</button>
+              <button class="chip" data-value="mid" type="button">Phổ biến</button>
+              <button class="chip" data-value="high" type="button">Cao cấp</button>
+            </div>
+          </div>
+
+          <div class="filter-group" data-filter-group="priority">
+            <label>Ưu tiên</label>
+            <div class="chip-group">
+              <button class="chip active" data-value="all" type="button">Tất cả</button>
+              <button class="chip" data-value="fast" type="button">Phục vụ nhanh</button>
+              <button class="chip" data-value="parking" type="button">Đỗ rộng</button>
+              <button class="chip" data-value="rest" type="button">Có phòng nghỉ</button>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <section class="feed">
+        <div class="cover card">
+          <img src="assets/cover-map.jpg" alt="Bản đồ Quảng Trị" />
+          <div class="cover-text">
+            <h1>Nhà ăn & nhà nghỉ tại Quảng Trị</h1>
+            <p>Danh sách gợi ý theo dữ liệu bản đồ mở.</p>
+          </div>
+        </div>
+        <div class="feed-head">
+          <div>
+            <h2>Điểm dừng đang hiển thị</h2>
+            <p>Ưu tiên bãi đỗ rộng và phục vụ nhanh.</p>
+          </div>
+          <div class="count">Hiển thị: <span data-count>6</span> điểm</div>
+        </div>
+
+        <article class="post place-card" data-id="thao-son-quan" data-type="eat" data-price="mid" data-priority="fast">
+          <img class="post-media" src="assets/thao-son-quan.jpg" alt="Bản đồ Thao Son Quan" />
+          <div class="post-head">
+            <div>
+              <h3>Thao Son Quan</h3>
+              <span>62 Hùng Vương, Đông Hà</span>
+            </div>
+            <span class="tag">Nhà ăn</span>
+          </div>
+          <p>Quán cơm gia đình, thuận tiện dừng xe trong khu trung tâm.</p>
+          <div class="post-meta">
+            <span>Giá: cập nhật tại quán</span>
+            <span>Giờ: cập nhật tại quán</span>
+          </div>
+          <div class="post-actions">
+            <a href="https://maps.google.com/?q=16.8196765,107.0986029" target="_blank" rel="noreferrer">Mở Google Maps</a>
+            <button type="button">Lưu</button>
+          </div>
+          <div class="feedback">
+            <label for="fb-thao-son-quan">Góp ý nhanh</label>
+            <textarea id="fb-thao-son-quan" placeholder="Chia sẻ chất lượng phục vụ, bãi đỗ, giá..." rows="2"></textarea>
+          <div class="feedback-actions">
+            <button type="button" class="submit-feedback" data-target="fb-thao-son-quan">Gửi góp ý</button>
+            <span class="feedback-note" data-feedback-count="thao-son-quan">0 góp ý</span>
+          </div>
+          <div class="feedback-status" data-feedback-status="thao-son-quan"></div>
+          <div class="feedback-list" data-feedback-list="thao-son-quan"></div>
+        </div>
+      </article>
+
+        <article class="post place-card" data-id="tuong-vi" data-type="eat" data-price="low" data-priority="parking">
+          <img class="post-media" src="assets/tuong-vi.jpg" alt="Bản đồ Tường Vĩ Restaurant" />
+          <div class="post-head">
+            <div>
+              <h3>Tường Vĩ Restaurant</h3>
+              <span>Quảng Trị</span>
+            </div>
+            <span class="tag">Nhà ăn</span>
+          </div>
+          <p>Quán ăn địa phương, phù hợp đoàn xe ghé ăn nhanh.</p>
+          <div class="post-meta">
+            <span>Giá: cập nhật tại quán</span>
+            <span>Giờ: cập nhật tại quán</span>
+          </div>
+          <div class="post-actions">
+            <a href="https://maps.google.com/?q=16.6399147,106.7391112" target="_blank" rel="noreferrer">Mở Google Maps</a>
+            <button type="button">Lưu</button>
+          </div>
+          <div class="feedback">
+            <label for="fb-tuong-vi">Góp ý nhanh</label>
+            <textarea id="fb-tuong-vi" placeholder="Chia sẻ chất lượng phục vụ, bãi đỗ, giá..." rows="2"></textarea>
+          <div class="feedback-actions">
+            <button type="button" class="submit-feedback" data-target="fb-tuong-vi">Gửi góp ý</button>
+            <span class="feedback-note" data-feedback-count="tuong-vi">0 góp ý</span>
+          </div>
+          <div class="feedback-status" data-feedback-status="tuong-vi"></div>
+          <div class="feedback-list" data-feedback-list="tuong-vi"></div>
+        </div>
+      </article>
+
+        <article class="post place-card" data-id="farm-coffee" data-type="eat" data-price="low" data-priority="fast">
+          <img class="post-media" src="assets/farm-coffee.jpg" alt="Bản đồ FARM COFFEE" />
+          <div class="post-head">
+            <div>
+              <h3>FARM COFFEE</h3>
+              <span>55 Nguyễn Trãi, Đông Hà</span>
+            </div>
+            <span class="tag">Cafe</span>
+          </div>
+          <p>Điểm nghỉ ngắn, có cà phê và đồ uống mát cho tài xế.</p>
+          <div class="post-meta">
+            <span>Giá: cập nhật tại quán</span>
+            <span>Giờ: cập nhật tại quán</span>
+          </div>
+          <div class="post-actions">
+            <a href="https://maps.google.com/?q=16.8160023,107.099987" target="_blank" rel="noreferrer">Mở Google Maps</a>
+            <button type="button">Lưu</button>
+          </div>
+          <div class="feedback">
+            <label for="fb-farm-coffee">Góp ý nhanh</label>
+            <textarea id="fb-farm-coffee" placeholder="Chia sẻ chất lượng phục vụ, bãi đỗ, giá..." rows="2"></textarea>
+          <div class="feedback-actions">
+            <button type="button" class="submit-feedback" data-target="fb-farm-coffee">Gửi góp ý</button>
+            <span class="feedback-note" data-feedback-count="farm-coffee">0 góp ý</span>
+          </div>
+          <div class="feedback-status" data-feedback-status="farm-coffee"></div>
+          <div class="feedback-list" data-feedback-list="farm-coffee"></div>
+        </div>
+      </article>
+
+        <article class="post place-card" data-id="muong-thanh" data-type="sleep" data-price="high" data-priority="rest">
+          <img class="post-media" src="assets/muong-thanh.jpg" alt="Bản đồ Mường Thanh Grand Quảng Trị" />
+          <div class="post-head">
+            <div>
+              <h3>Mường Thanh Grand Quảng Trị</h3>
+              <span>68 Lê Duẩn, Đông Hà</span>
+            </div>
+            <span class="tag">Khách sạn</span>
+          </div>
+          <p>Khách sạn lớn, tiện nghi đầy đủ, phù hợp nghỉ qua đêm.</p>
+          <div class="post-meta">
+            <span>Giá: liên hệ trực tiếp</span>
+            <span>Hotline: +84 233 389 8888</span>
+          </div>
+          <div class="post-actions">
+            <a href="https://maps.google.com/?q=16.8189356,107.1054522" target="_blank" rel="noreferrer">Mở Google Maps</a>
+            <button type="button">Lưu</button>
+          </div>
+          <div class="feedback">
+            <label for="fb-muong-thanh">Góp ý nhanh</label>
+            <textarea id="fb-muong-thanh" placeholder="Chia sẻ chất lượng phục vụ, bãi đỗ, giá..." rows="2"></textarea>
+          <div class="feedback-actions">
+            <button type="button" class="submit-feedback" data-target="fb-muong-thanh">Gửi góp ý</button>
+            <span class="feedback-note" data-feedback-count="muong-thanh">0 góp ý</span>
+          </div>
+          <div class="feedback-status" data-feedback-status="muong-thanh"></div>
+          <div class="feedback-list" data-feedback-list="muong-thanh"></div>
+        </div>
+      </article>
+
+        <article class="post place-card" data-id="sepon" data-type="sleep" data-price="mid" data-priority="rest">
+          <img class="post-media" src="assets/sepon.jpg" alt="Bản đồ Khách sạn Sepon" />
+          <div class="post-head">
+            <div>
+              <h3>Khách sạn Sepon</h3>
+              <span>Quảng Trị</span>
+            </div>
+            <span class="tag">Khách sạn</span>
+          </div>
+          <p>Điểm nghỉ chân phổ biến, thuận tiện trên tuyến Tây Quảng Trị.</p>
+          <div class="post-meta">
+            <span>Giá: liên hệ trực tiếp</span>
+            <span>Giờ: cập nhật tại quán</span>
+          </div>
+          <div class="post-actions">
+            <a href="https://maps.google.com/?q=16.6186164,106.6001001" target="_blank" rel="noreferrer">Mở Google Maps</a>
+            <button type="button">Lưu</button>
+          </div>
+          <div class="feedback">
+            <label for="fb-sepon">Góp ý nhanh</label>
+            <textarea id="fb-sepon" placeholder="Chia sẻ chất lượng phục vụ, bãi đỗ, giá..." rows="2"></textarea>
+          <div class="feedback-actions">
+            <button type="button" class="submit-feedback" data-target="fb-sepon">Gửi góp ý</button>
+            <span class="feedback-note" data-feedback-count="sepon">0 góp ý</span>
+          </div>
+          <div class="feedback-status" data-feedback-status="sepon"></div>
+          <div class="feedback-list" data-feedback-list="sepon"></div>
+        </div>
+      </article>
+
+        <article class="post place-card" data-id="thanh-minh" data-type="sleep" data-price="low" data-priority="rest">
+          <img class="post-media" src="assets/thanh-minh.jpg" alt="Bản đồ Thanh Minh Guest House" />
+          <div class="post-head">
+            <div>
+              <h3>Thanh Minh Guest House</h3>
+              <span>Quảng Trị</span>
+            </div>
+            <span class="tag">Nhà nghỉ</span>
+          </div>
+          <p>Nhà nghỉ bình dân, phù hợp nghỉ nhanh giữa chặng.</p>
+          <div class="post-meta">
+            <span>Giá: liên hệ trực tiếp</span>
+            <span>Giờ: cập nhật tại quán</span>
+          </div>
+          <div class="post-actions">
+            <a href="https://maps.google.com/?q=16.626694,106.7380956" target="_blank" rel="noreferrer">Mở Google Maps</a>
+            <button type="button">Lưu</button>
+          </div>
+          <div class="feedback">
+            <label for="fb-thanh-minh">Góp ý nhanh</label>
+            <textarea id="fb-thanh-minh" placeholder="Chia sẻ chất lượng phục vụ, bãi đỗ, giá..." rows="2"></textarea>
+          <div class="feedback-actions">
+            <button type="button" class="submit-feedback" data-target="fb-thanh-minh">Gửi góp ý</button>
+            <span class="feedback-note" data-feedback-count="thanh-minh">0 góp ý</span>
+          </div>
+          <div class="feedback-status" data-feedback-status="thanh-minh"></div>
+          <div class="feedback-list" data-feedback-list="thanh-minh"></div>
+        </div>
+      </article>
+      </section>
+
+      <aside class="sidebar right">
+        <section class="card note">
+          <h2>Lưu ý cho tài xế</h2>
+          <p>
+            Mỗi điểm nằm trong địa bàn Quảng Trị theo dữ liệu bản đồ mở. Với đoàn xe tải,
+            nên gọi trước 15 phút để giữ chỗ bãi đỗ hoặc phòng nghỉ.
+          </p>
+        </section>
+
+        <section class="card contact">
+          <h2>Liên hệ nhanh</h2>
+          <ul>
+            <li>Hotline hỗ trợ lộ trình: 0233 7 89 10 11</li>
+            <li>Zalo nhóm tài xế Quảng Trị: 0987 123 456</li>
+            <li>Cập nhật quán mới: quangtri.stop@gmail.com</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">Quảng Trị Dừng Chân • Gợi ý ăn uống & nghỉ chân cho hành trình đường dài.</footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
